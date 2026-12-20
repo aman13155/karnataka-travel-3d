@@ -1,0 +1,1195 @@
+{
+ "templates": {
+  "heritage": {
+   "stay": [
+    700,
+    2000,
+    5500
+   ],
+   "food": [
+    350,
+    700,
+    1600
+   ],
+   "move": [
+    250,
+    700,
+    1800
+   ],
+   "do": [
+    80,
+    300,
+    900
+   ]
+  },
+  "city": {
+   "stay": [
+    1000,
+    2800,
+    8000
+   ],
+   "food": [
+    450,
+    1000,
+    2500
+   ],
+   "move": [
+    250,
+    700,
+    1800
+   ],
+   "do": [
+    100,
+    500,
+    1800
+   ]
+  },
+  "hills": {
+   "stay": [
+    900,
+    3000,
+    9000
+   ],
+   "food": [
+    400,
+    900,
+    2200
+   ],
+   "move": [
+    400,
+    1200,
+    2800
+   ],
+   "do": [
+    100,
+    500,
+    1500
+   ]
+  },
+  "wildlife": {
+   "stay": [
+    2500,
+    7000,
+    18000
+   ],
+   "food": [
+    500,
+    1200,
+    2500
+   ],
+   "move": [
+    300,
+    900,
+    2200
+   ],
+   "do": [
+    1500,
+    2500,
+    5000
+   ]
+  },
+  "beach": {
+   "stay": [
+    600,
+    2200,
+    7000
+   ],
+   "food": [
+    350,
+    800,
+    2000
+   ],
+   "move": [
+    250,
+    700,
+    1800
+   ],
+   "do": [
+    0,
+    400,
+    1500
+   ]
+  },
+  "pilgrim": {
+   "stay": [
+    400,
+    1500,
+    4500
+   ],
+   "food": [
+    200,
+    500,
+    1200
+   ],
+   "move": [
+    200,
+    600,
+    1500
+   ],
+   "do": [
+    0,
+    200,
+    600
+   ]
+  },
+  "adventure": {
+   "stay": [
+    1200,
+    3200,
+    8000
+   ],
+   "food": [
+    400,
+    900,
+    1800
+   ],
+   "move": [
+    300,
+    800,
+    2000
+   ],
+   "do": [
+    1200,
+    2500,
+    4500
+   ]
+  },
+  "short": {
+   "stay": [
+    800,
+    2200,
+    6000
+   ],
+   "food": [
+    300,
+    600,
+    1400
+   ],
+   "move": [
+    300,
+    700,
+    1800
+   ],
+   "do": [
+    50,
+    200,
+    600
+   ]
+  }
+ },
+ "list": [
+  {
+   "id": "hampi",
+   "ll": [
+    15.335,
+    76.46
+   ],
+   "n": "Hampi",
+   "kn": "ಹಂಪಿ",
+   "reg": "North Karnataka",
+   "cat": [
+    "heritage"
+   ],
+   "best": "Oct–Feb",
+   "days": "2–3",
+   "from": "About 340 km from Bengaluru. Overnight bus or train to Hosapete (13 km away), then an auto or cab.",
+   "tag": "The ruined capital of the Vijayanagara Empire.",
+   "about": "Hampi is a UNESCO World Heritage Site spread over boulder-strewn hills beside the Tungabhadra river. Temples, markets, elephant stables and royal enclosures from the 14th–16th centuries are scattered across the landscape.",
+   "see": [
+    "Virupaksha Temple and the bazaar street",
+    "Vittala Temple and its stone chariot",
+    "Hemakuta Hill at sunset",
+    "Matanga Hill at sunrise",
+    "Lotus Mahal and the Elephant Stables"
+   ],
+   "tip": "Rent a bicycle or e-scooter for the ruins. Start by 7 am, because midday heat on bare rock is strong.",
+   "w": "Hampi",
+   "img": "hampi.jpg",
+   "bt": "heritage",
+   "reach": [
+    1400,
+    2600,
+    6500
+   ]
+  },
+  {
+   "id": "mysuru",
+   "ll": [
+    12.305,
+    76.655
+   ],
+   "n": "Mysuru",
+   "kn": "ಮೈಸೂರು",
+   "reg": "South Karnataka",
+   "cat": [
+    "heritage",
+    "city"
+   ],
+   "best": "Oct–Mar",
+   "days": "2",
+   "from": "About 150 km from Bengaluru, roughly 3 hours by road. Frequent trains and buses run all day.",
+   "tag": "Palaces, silk and sandalwood.",
+   "about": "Mysuru was the seat of the Wodeyar kings. The Indo-Saracenic Mysore Palace lights up with about 100,000 bulbs on Sundays and festival evenings, and the city hosts the famous Dasara celebrations each autumn.",
+   "see": [
+    "Mysore Palace (Amba Vilas)",
+    "Chamundi Hills and the Nandi statue",
+    "Devaraja Market",
+    "St Philomena's Church",
+    "Brindavan Gardens at Krishnarajasagara"
+   ],
+   "tip": "Palace lighting is brightest on Sunday evenings. Buy sandalwood and silk only from government emporia or trusted shops.",
+   "w": "Mysore Palace",
+   "img": "mysore-palace.webp",
+   "bt": "city",
+   "reach": [
+    400,
+    900,
+    3000
+   ]
+  },
+  {
+   "id": "coorg",
+   "ll": [
+    12.42,
+    75.74
+   ],
+   "n": "Coorg (Kodagu)",
+   "kn": "ಕೊಡಗು",
+   "reg": "South Karnataka",
+   "cat": [
+    "hills",
+    "nature"
+   ],
+   "best": "Oct–Mar",
+   "days": "3",
+   "from": "About 250 km from Bengaluru. Buses to Madikeri; the nearest rail station is Mysuru (about 120 km).",
+   "tag": "Coffee estates in the mist.",
+   "about": "Kodagu is a misty hill district of coffee, pepper and cardamom plantations. It has its own warrior culture, a distinct cuisine with pandi curry and kadambuttu, and many waterfalls in the monsoon.",
+   "see": [
+    "Abbey Falls",
+    "Raja's Seat in Madikeri",
+    "Dubare elephant camp",
+    "Talakaveri, the source of the Kaveri",
+    "Namdroling Monastery at Bylakuppe"
+   ],
+   "tip": "Homestays in coffee estates are the best value. Book ahead for long weekends and avoid driving the ghats after dark.",
+   "w": "Kodagu district",
+   "img": "coorg.webp",
+   "bt": "hills",
+   "reach": [
+    900,
+    1600,
+    4500
+   ]
+  },
+  {
+   "id": "jog-falls",
+   "ll": [
+    14.23,
+    74.81
+   ],
+   "n": "Jog Falls",
+   "kn": "ಜೋಗ ಜಲಪಾತ",
+   "reg": "Malnad",
+   "cat": [
+    "nature"
+   ],
+   "best": "Jul–Oct",
+   "days": "1–2",
+   "from": "About 380 km from Bengaluru. Take a bus to Sagara (30 km) then local transport, or a train to Shivamogga (about 100 km).",
+   "tag": "Four cascades dropping about 250 metres.",
+   "about": "The Sharavathi river plunges as Raja, Rani, Roarer and Rocket into a deep gorge in the Western Ghats. It is at its most spectacular after the monsoon rains and thin in summer.",
+   "see": [
+    "The main viewpoint",
+    "Steps down to the base of the falls",
+    "Linganamakki Dam",
+    "Sagara and the Varadahalli area"
+   ],
+   "tip": "In dry months the falls can nearly vanish, because water is diverted for power. Go between July and October.",
+   "w": "Jog Falls",
+   "img": "jog-falls.jpg",
+   "bt": "short",
+   "reach": [
+    1200,
+    2200,
+    5500
+   ],
+   "bx": {
+    "stay": [
+     700,
+     2000,
+     5500
+    ]
+   }
+  },
+  {
+   "id": "gokarna",
+   "ll": [
+    14.55,
+    74.32
+   ],
+   "n": "Gokarna",
+   "kn": "ಗೋಕರ್ಣ",
+   "reg": "Coastal Karnataka",
+   "cat": [
+    "beach",
+    "pilgrim"
+   ],
+   "best": "Oct–Mar",
+   "days": "3",
+   "from": "About 480 km from Bengaluru. Overnight bus or train to Gokarna Road (about 9 km) or Ankola.",
+   "tag": "A temple town and quiet beaches.",
+   "about": "Gokarna combines a sacred temple town with some of the state's most scenic beaches. Om, Kudle, Half Moon and Paradise beaches are linked by coastal trails.",
+   "see": [
+    "Mahabaleshwar Temple",
+    "Om Beach",
+    "Kudle to Om to Half Moon beach walk",
+    "Paradise Beach",
+    "Sunset at Kudle Beach"
+   ],
+   "tip": "Swim only in the lifeguarded areas, as currents are strong. Beach shacks are basic and book out in peak season.",
+   "w": "Gokarna, Karnataka",
+   "img": "gokarna.jpg",
+   "bt": "beach",
+   "reach": [
+    1500,
+    2800,
+    7000
+   ]
+  },
+  {
+   "id": "badami",
+   "ll": [
+    15.915,
+    75.685
+   ],
+   "n": "Badami",
+   "kn": "ಬಾದಾಮಿ",
+   "reg": "North Karnataka",
+   "cat": [
+    "heritage"
+   ],
+   "best": "Oct–Feb",
+   "days": "2",
+   "from": "About 480 km from Bengaluru. Take a train to Badami station or an overnight bus to Bagalkot or Badami.",
+   "tag": "Red sandstone cliffs and Chalukya cave temples.",
+   "about": "Badami was the capital of the early Chalukyas in the 6th–8th centuries. Its four rock-cut cave temples, carved into a red sandstone cliff above the Agastya Lake, are among the earliest in southern India.",
+   "see": [
+    "The four cave temples",
+    "Agastya Lake",
+    "Bhutanatha temples",
+    "Badami Fort and the Upper Shivalaya",
+    "Archaeological museum"
+   ],
+   "tip": "Climb the caves early in the morning, since the sandstone gets hot. Hire a local guide for the sculptures' stories.",
+   "w": "Badami",
+   "img": "badami.jpg",
+   "bt": "heritage",
+   "reach": [
+    1600,
+    2800,
+    6500
+   ]
+  },
+  {
+   "id": "bengaluru",
+   "ll": [
+    12.97,
+    77.59
+   ],
+   "n": "Bengaluru",
+   "kn": "ಬೆಂಗಳೂರು",
+   "reg": "South Karnataka",
+   "cat": [
+    "city"
+   ],
+   "best": "Oct–Feb",
+   "days": "2–3",
+   "from": "Karnataka's capital and main gateway, with an international airport and rail links across India.",
+   "tag": "The garden city and gateway to the state.",
+   "about": "Bengaluru is a modern tech hub with parks, old temples, breweries and a lively food scene. It is the easiest place to start a trip across the state.",
+   "see": [
+    "Lalbagh Botanical Garden",
+    "Cubbon Park and the Vidhana Soudha",
+    "Bangalore Palace",
+    "Bull Temple and Basavanagudi",
+    "Commercial Street and VV Puram food street"
+   ],
+   "tip": "Use the metro and app cabs to avoid traffic. Weekday peak hours, 8–11 am and 5–9 pm, can double travel times.",
+   "w": "Bengaluru",
+   "img": "bengaluru.jpg",
+   "bt": "city",
+   "reach": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "chikmagalur",
+   "ll": [
+    13.32,
+    75.775
+   ],
+   "n": "Chikmagalur",
+   "kn": "ಚಿಕ್ಕಮಗಳೂರು",
+   "reg": "Malnad",
+   "cat": [
+    "hills",
+    "nature"
+   ],
+   "best": "Sep–Mar",
+   "days": "2–3",
+   "from": "About 250 km from Bengaluru. Buses run to Chikmagalur town; the nearest rail station is Kadur.",
+   "tag": "The coffee land with Karnataka's highest peaks.",
+   "about": "Chikmagalur is where coffee was first grown in India. The Baba Budan hills include Mullayanagiri, the highest peak in Karnataka at about 1,930 metres, and trails, waterfalls and estate stays.",
+   "see": [
+    "Mullayanagiri sunrise trek",
+    "Baba Budangiri and the cave shrine",
+    "Hebbe Falls",
+    "Kemmannugundi hill station",
+    "A coffee estate tour"
+   ],
+   "tip": "Mullayanagiri has a short paved road and a final stairway, so start before dawn for clear views.",
+   "w": "Chikmagalur",
+   "img": "chikmagalur.jpg",
+   "bt": "hills",
+   "reach": [
+    800,
+    1500,
+    4200
+   ]
+  },
+  {
+   "id": "udupi",
+   "ll": [
+    13.34,
+    74.75
+   ],
+   "n": "Udupi and Malpe",
+   "kn": "ಉಡುಪಿ",
+   "reg": "Coastal Karnataka",
+   "cat": [
+    "pilgrim",
+    "beach"
+   ],
+   "best": "Oct–Mar",
+   "days": "2",
+   "from": "About 400 km from Bengaluru. Overnight buses and trains reach Udupi station directly.",
+   "tag": "Krishna temple, beaches and the birthplace of the Udupi cuisine.",
+   "about": "Udupi is known for the Sri Krishna Matha, founded by Madhvacharya, and for its vegetarian cooking. Malpe beach and boats to St Mary's Island are a short drive away.",
+   "see": [
+    "Sri Krishna Matha",
+    "Malpe Beach",
+    "St Mary's Island (basalt columns)",
+    "Kaup Beach and lighthouse",
+    "Local bhuta kola and yakshagana performances"
+   ],
+   "tip": "Ferries to St Mary's Island do not run in the monsoon. Try the local Udupi meals in the temple streets.",
+   "w": "Udupi",
+   "img": "udupi-ritual.jpg",
+   "bt": "beach",
+   "reach": [
+    1300,
+    2400,
+    6000
+   ]
+  },
+  {
+   "id": "mangaluru",
+   "ll": [
+    12.91,
+    74.855
+   ],
+   "n": "Mangaluru",
+   "kn": "ಮಂಗಳೂರು",
+   "reg": "Coastal Karnataka",
+   "cat": [
+    "city",
+    "beach"
+   ],
+   "best": "Nov–Feb",
+   "days": "2",
+   "from": "About 350 km from Bengaluru. Flights, trains and buses connect Mangaluru to major cities.",
+   "tag": "A port city for seafood and beaches.",
+   "about": "Mangaluru is the main city of the coast, with temples, old churches and a strong seafood tradition. It is a good base for Udupi, Dharmasthala and the beaches.",
+   "see": [
+    "Panambur and Tannirbhavi beaches",
+    "Kadri Manjunath Temple",
+    "St Aloysius Chapel",
+    "Pilikula Nisargadhama",
+    "Fish thali and neer dosa"
+   ],
+   "tip": "Try ghee roast, kori rotti and fish curry. Heavy rain from June to September can disrupt travel.",
+   "w": "Mangalore",
+   "img": null,
+   "bt": "city",
+   "reach": [
+    1100,
+    2200,
+    6000
+   ]
+  },
+  {
+   "id": "belur-halebidu",
+   "ll": [
+    13.16,
+    75.865
+   ],
+   "n": "Belur and Halebidu",
+   "kn": "ಬೇಲೂರು ಹಳೇಬೀಡು",
+   "reg": "South Karnataka",
+   "cat": [
+    "heritage"
+   ],
+   "best": "Oct–Mar",
+   "days": "1–2",
+   "from": "About 220 km from Bengaluru. Both towns are 16 km apart, near Hassan (rail station).",
+   "tag": "Hoysala temples with intricate stone carving.",
+   "about": "The Chennakeshava Temple at Belur and the Hoysaleswara Temple at Halebidu show the Hoysala dynasty's detailed sculpture. They are part of the UNESCO World Heritage listing for the sacred ensembles of the Hoysalas.",
+   "see": [
+    "Chennakeshava Temple, Belur",
+    "Hoysaleswara Temple, Halebidu",
+    "Jain basadis at Halebidu",
+    "Shravanabelagola, within reach by road"
+   ],
+   "tip": "Hire a guide who can explain the carvings. Dress modestly at the temples.",
+   "w": "Belur, Karnataka",
+   "img": null,
+   "bt": "heritage",
+   "reach": [
+    700,
+    1400,
+    4000
+   ]
+  },
+  {
+   "id": "shravanabelagola",
+   "ll": [
+    12.855,
+    76.485
+   ],
+   "n": "Shravanabelagola",
+   "kn": "ಶ್ರವಣಬೆಳಗೊಳ",
+   "reg": "South Karnataka",
+   "cat": [
+    "pilgrim",
+    "heritage"
+   ],
+   "best": "Oct–Mar",
+   "days": "1",
+   "from": "About 145 km from Bengaluru. Take a bus to Channarayapatna or Hassan then local transport.",
+   "tag": "The giant monolithic statue of Gommateshwara.",
+   "about": "A roughly 18-metre monolithic statue of Gommateshwara (Bahubali) stands on Vindhyagiri hill. The site is among the most important Jain pilgrimages and hosts the Mahamastakabhisheka festival every 12 years.",
+   "see": [
+    "Vindhyagiri hill and the statue (about 600 steps)",
+    "Chandragiri hill and ancient basadis",
+    "The local Jain monastery"
+   ],
+   "tip": "Footwear is removed at the base. Go early or late to avoid midday heat on the steps.",
+   "w": "Shravanabelagola",
+   "img": null,
+   "bt": "pilgrim",
+   "reach": [
+    500,
+    1000,
+    3200
+   ]
+  },
+  {
+   "id": "bandipur",
+   "ll": [
+    11.67,
+    76.63
+   ],
+   "n": "Bandipur",
+   "kn": "ಬಂಡೀಪುರ",
+   "reg": "South Karnataka",
+   "cat": [
+    "wildlife"
+   ],
+   "best": "Oct–May",
+   "days": "2",
+   "from": "About 220 km from Bengaluru. Drive via Mysuru and Gundlupete; buses reach Gundlupete.",
+   "tag": "Tiger reserve in the Nilgiri forests.",
+   "about": "Bandipur National Park is part of the Nilgiri Biosphere Reserve and is known for tigers, elephants, gaur and deer. Forest department safaris go through dry deciduous forest.",
+   "see": [
+    "Morning and evening jungle safari",
+    "Gopalaswamy Betta hill temple",
+    "Nearby Mudumalai (Tamil Nadu) and Nagarhole"
+   ],
+   "tip": "Book forest safaris ahead online. Night traffic on the highway through the reserve is banned.",
+   "w": "Bandipur National Park",
+   "img": "bandipur.webp",
+   "bt": "wildlife",
+   "reach": [
+    800,
+    1400,
+    4500
+   ]
+  },
+  {
+   "id": "kabini",
+   "ll": [
+    11.97,
+    76.35
+   ],
+   "n": "Kabini and Nagarhole",
+   "kn": "ಕಬಿನಿ",
+   "reg": "South Karnataka",
+   "cat": [
+    "wildlife"
+   ],
+   "best": "Oct–May",
+   "days": "2–3",
+   "from": "About 220 km from Bengaluru via Mysuru and HD Kote. Private taxis or bus to HD Kote, then lodge transfer.",
+   "tag": "Elephants on the backwaters and rare black panther sightings.",
+   "about": "Kabini reservoir lies on the edge of Nagarhole National Park. Safari boats and jeeps show elephants, wild dogs, tigers and, occasionally, a black leopard.",
+   "see": [
+    "Boat safari on the Kabini backwaters",
+    "Jeep safari in Nagarhole",
+    "Bird watching around the reservoir"
+   ],
+   "tip": "Jungle lodges often include safaris and meals in one package. Summer (Mar–May) is best for sightings at the water.",
+   "w": "Kabini Reservoir",
+   "img": "wildlife.jpg",
+   "bt": "wildlife",
+   "reach": [
+    900,
+    1800,
+    5000
+   ]
+  },
+  {
+   "id": "dandeli",
+   "ll": [
+    15.25,
+    74.62
+   ],
+   "n": "Dandeli",
+   "kn": "ದಾಂಡೇಲಿ",
+   "reg": "Malnad",
+   "cat": [
+    "adventure",
+    "wildlife"
+   ],
+   "best": "Oct–Feb",
+   "days": "2–3",
+   "from": "About 460 km from Bengaluru. Take a train to Hubballi or Alnavar then a cab (about 70 km).",
+   "tag": "White-water rafting and forest stays.",
+   "about": "Dandeli sits in the Western Ghats beside the Kali river, with rafting, kayaking, coracle rides and bird watching in the Dandeli Wildlife Sanctuary.",
+   "see": [
+    "White-water rafting on the Kali river",
+    "Kayaking and coracle rides",
+    "Syntheri Rocks",
+    "Wildlife sanctuary safaris"
+   ],
+   "tip": "Rafting is allowed only at some times of the year (usually after the monsoon). Check the operator's licence and life jackets.",
+   "w": "Dandeli",
+   "img": "kayaking.jpg",
+   "bt": "adventure",
+   "reach": [
+    1300,
+    2400,
+    6000
+   ]
+  },
+  {
+   "id": "nandi-hills",
+   "ll": [
+    13.37,
+    77.68
+   ],
+   "n": "Nandi Hills",
+   "kn": "ನಂದಿ ಬೆಟ್ಟ",
+   "reg": "South Karnataka",
+   "cat": [
+    "hills"
+   ],
+   "best": "Oct–Feb",
+   "days": "1",
+   "from": "About 60 km from Bengaluru by road. Self-drive or cab; buses run to Chikkaballapur.",
+   "tag": "A sunrise hill station close to Bengaluru.",
+   "about": "Nandi Hills rises about 1,480 metres above sea level. It is known for sunrise views above the clouds, an old fort and Tipu's Drop, and the nearby Bhoga Nandeeshwara temple.",
+   "see": [
+    "Sunrise viewpoint",
+    "Tipu's Drop",
+    "Bhoga Nandeeshwara Temple",
+    "Skandagiri trek nearby"
+   ],
+   "tip": "Reach before 5:30 am on weekdays to beat traffic. Entry is regulated on weekends and holidays.",
+   "w": "Nandi Hills",
+   "img": "nandi-hills.jpg",
+   "bt": "short",
+   "reach": [
+    250,
+    500,
+    2000
+   ]
+  },
+  {
+   "id": "murudeshwar",
+   "ll": [
+    14.09,
+    74.49
+   ],
+   "n": "Murudeshwar",
+   "kn": "ಮುರುಡೇಶ್ವರ",
+   "reg": "Coastal Karnataka",
+   "cat": [
+    "pilgrim",
+    "beach"
+   ],
+   "best": "Oct–Mar",
+   "days": "1",
+   "from": "About 480 km from Bengaluru. Murdeshwar railway station is close to the town.",
+   "tag": "A towering Shiva statue and a 20-storey gopura.",
+   "about": "Murudeshwar has a 123-foot Shiva statue and a tall temple gateway on a headland facing the Arabian Sea. Netrani island, known for diving, is a boat ride away.",
+   "see": [
+    "Shiva statue and the Raja Gopura",
+    "Murudeshwar Beach",
+    "Netrani Island snorkelling and diving trips"
+   ],
+   "tip": "Visit at sunset. Diving and snorkelling are seasonal, so confirm availability.",
+   "w": "Murdeshwar",
+   "img": null,
+   "bt": "beach",
+   "reach": [
+    1500,
+    2800,
+    7000
+   ]
+  },
+  {
+   "id": "kudremukh",
+   "ll": [
+    13.22,
+    75.25
+   ],
+   "n": "Kudremukh",
+   "kn": "ಕುದುರೆಮುಖ",
+   "reg": "Malnad",
+   "cat": [
+    "hills",
+    "nature"
+   ],
+   "best": "Oct–Feb",
+   "days": "2",
+   "from": "About 340 km from Bengaluru. Buses to Kalasa or Karkala, then a short taxi to the park.",
+   "tag": "Rolling grasslands and a horse-face peak.",
+   "about": "Kudremukh national park has rolling shola grasslands and a peak shaped like a horse's face. It is one of the most popular treks in the state, with strict forest-department rules.",
+   "see": [
+    "Kudremukh peak trek",
+    "Lakya Dam and the view",
+    "Hanuman Gundi Falls",
+    "Kalasa temple town"
+   ],
+   "tip": "Book treks through the official Aranya Vihaara portal and carry a government ID.",
+   "w": "Kudremukh",
+   "img": null,
+   "bt": "hills",
+   "reach": [
+    1000,
+    1800,
+    5000
+   ]
+  },
+  {
+   "id": "srirangapatna",
+   "ll": [
+    12.42,
+    76.69
+   ],
+   "n": "Srirangapatna",
+   "kn": "ಶ್ರೀರಂಗಪಟ್ಟಣ",
+   "reg": "South Karnataka",
+   "cat": [
+    "heritage"
+   ],
+   "best": "Oct–Mar",
+   "days": "1",
+   "from": "About 125 km from Bengaluru and 15 km from Mysuru. Trains and buses stop at Srirangapatna.",
+   "tag": "Tipu Sultan's island fortress town.",
+   "about": "Srirangapatna sits on an island in the Kaveri river and was the capital of Tipu Sultan. The Ranganathaswamy Temple, his Summer Palace and his tomb are within a short distance of each other.",
+   "see": [
+    "Ranganathaswamy Temple",
+    "Tipu Sultan's Summer Palace (Dariya Daulat)",
+    "Gumbaz mausoleum",
+    "Ranganathittu Bird Sanctuary close by"
+   ],
+   "tip": "Combine with Mysuru on a day trip. Public transport is easy from Mysuru.",
+   "w": "Srirangapatna",
+   "img": null,
+   "bt": "heritage",
+   "reach": [
+    350,
+    800,
+    2800
+   ]
+  },
+  {
+   "id": "sakleshpur",
+   "ll": [
+    12.94,
+    75.78
+   ],
+   "n": "Sakleshpur",
+   "kn": "ಸಕಲೇಶಪುರ",
+   "reg": "Malnad",
+   "cat": [
+    "hills",
+    "nature"
+   ],
+   "best": "Oct–Mar",
+   "days": "2",
+   "from": "About 220 km from Bengaluru. Trains and buses stop at Sakleshpur.",
+   "tag": "Coffee, forts and misty ghat views.",
+   "about": "Sakleshpur is a quieter Western Ghats base with coffee estates and the star-shaped Manjarabad Fort built by Tipu Sultan. The rail and road routes through the ghats are scenic.",
+   "see": [
+    "Manjarabad Fort",
+    "Bisle Ghat viewpoint",
+    "Estate stays and walks",
+    "Shiradi Ghat railway views"
+   ],
+   "tip": "Mist and landslides can close ghat roads in heavy rain. Check conditions before travel.",
+   "w": "Sakleshpur",
+   "img": null,
+   "bt": "hills",
+   "reach": [
+    700,
+    1300,
+    4000
+   ]
+  },
+  {
+   "id": "agumbe",
+   "ll": [
+    13.5,
+    75.09
+   ],
+   "n": "Agumbe",
+   "kn": "ಆಗುಂಬೆ",
+   "reg": "Malnad",
+   "cat": [
+    "nature",
+    "hills"
+   ],
+   "best": "Jun–Feb",
+   "days": "1–2",
+   "from": "About 360 km from Bengaluru. Buses to Thirthahalli or Shivamogga then local transport.",
+   "tag": "Sunset point and one of the rainiest places in the south.",
+   "about": "Agumbe is a rainforest village in the Shivamogga district, known for heavy rain, king cobras and sunset views over the Arabian Sea. It is the gateway to Barkana Falls and the Kundadri hill.",
+   "see": [
+    "Agumbe sunset point",
+    "Barkana Falls viewpoint",
+    "Kundadri hill",
+    "Rainforest research station area"
+   ],
+   "tip": "Carry rain gear. Leeches are common in the monsoon.",
+   "w": "Agumbe",
+   "img": null,
+   "bt": "short",
+   "reach": [
+    1200,
+    2200,
+    5500
+   ]
+  },
+  {
+   "id": "vijayapura",
+   "ll": [
+    16.83,
+    75.71
+   ],
+   "n": "Vijayapura (Bijapur)",
+   "kn": "ವಿಜಯಪುರ",
+   "reg": "North Karnataka",
+   "cat": [
+    "heritage"
+   ],
+   "best": "Oct–Feb",
+   "days": "2",
+   "from": "About 530 km from Bengaluru. Overnight trains and buses reach Vijayapura.",
+   "tag": "Gol Gumbaz and the Adil Shahi monuments.",
+   "about": "Vijayapura was the capital of the Adil Shahi dynasty. Gol Gumbaz, the mausoleum of Muhammad Adil Shah, has one of the largest domes in the world and a famous whispering gallery.",
+   "see": [
+    "Gol Gumbaz and the whispering gallery",
+    "Ibrahim Rauza",
+    "Bara Kaman",
+    "Malik-e-Maidan cannon",
+    "Jama Masjid"
+   ],
+   "tip": "Summers are very hot, so visit between October and February.",
+   "w": "Gol Gumbaz",
+   "img": null,
+   "bt": "heritage",
+   "reach": [
+    1700,
+    3000,
+    7500
+   ]
+  },
+  {
+   "id": "bidar",
+   "ll": [
+    17.91,
+    77.52
+   ],
+   "n": "Bidar",
+   "kn": "ಬೀದರ್",
+   "reg": "North Karnataka",
+   "cat": [
+    "heritage"
+   ],
+   "best": "Oct–Feb",
+   "days": "2",
+   "from": "About 700 km from Bengaluru. The nearest large city is Hyderabad, about 140 km; trains link to Bidar.",
+   "tag": "Bahmani fort, madrasa and Bidriware crafts.",
+   "about": "Bidar is a historic Bahmani city in the far north of the state. Its fort, the Mahmud Gawan Madrasa and the Bahmani tombs are well known, as is the inlaid metalwork called Bidriware.",
+   "see": [
+    "Bidar Fort",
+    "Mahmud Gawan Madrasa",
+    "Bahmani Tombs at Ashtur",
+    "Papanash Shiva Temple",
+    "Bidriware workshops"
+   ],
+   "tip": "Buy Bidriware from local workshops. Bring water and sun protection.",
+   "w": "Bidar",
+   "img": null,
+   "bt": "heritage",
+   "reach": [
+    1800,
+    3200,
+    7500
+   ]
+  },
+  {
+   "id": "pattadakal-aihole",
+   "ll": [
+    15.95,
+    75.82
+   ],
+   "n": "Pattadakal and Aihole",
+   "kn": "ಪಟ್ಟದಕಲ್ಲು ಐಹೊಳೆ",
+   "reg": "North Karnataka",
+   "cat": [
+    "heritage"
+   ],
+   "best": "Oct–Feb",
+   "days": "1–2",
+   "from": "Near Badami: Aihole is about 35 km and Pattadakal about 22 km by road.",
+   "tag": "Cradle of Indian temple architecture.",
+   "about": "Pattadakal is a UNESCO World Heritage Site where Chalukyan temples blend northern and southern styles. Aihole, nearby, has over a hundred early temples where builders experimented with forms.",
+   "see": [
+    "Virupaksha Temple, Pattadakal",
+    "Durga Temple, Aihole",
+    "Lad Khan Temple",
+    "Meguti Temple view"
+   ],
+   "tip": "Combine with Badami in 2 days. Hire a car in Badami for the full circuit.",
+   "w": "Pattadakal",
+   "img": null,
+   "bt": "heritage",
+   "reach": [
+    1700,
+    3000,
+    7000
+   ]
+  },
+  {
+   "id": "ranganathittu",
+   "ll": [
+    12.43,
+    76.66
+   ],
+   "n": "Ranganathittu Bird Sanctuary",
+   "kn": "ರಂಗನತಿಟ್ಟು",
+   "reg": "South Karnataka",
+   "cat": [
+    "wildlife",
+    "nature"
+   ],
+   "best": "Jun–Nov & Dec–Feb",
+   "days": "1",
+   "from": "About 130 km from Bengaluru, near Srirangapatna. Reach by bus or train to Srirangapatna.",
+   "tag": "Boat rides among nesting birds.",
+   "about": "Ranganathittu is a bird sanctuary on islets of the Kaveri. Boat rides pass nesting painted storks, spoonbills, egrets and marsh crocodiles.",
+   "see": [
+    "Boat ride among the islets",
+    "Marsh crocodiles on the banks",
+    "Painted storks and cormorants"
+   ],
+   "tip": "Early morning boat rides are the best for birds. Binoculars help.",
+   "w": "Ranganathittu Bird Sanctuary",
+   "img": null,
+   "bt": "short",
+   "reach": [
+    400,
+    900,
+    3000
+   ]
+  },
+  {
+   "id": "yana",
+   "ll": [
+    14.58,
+    74.55
+   ],
+   "n": "Yana",
+   "kn": "ಯಾಣ",
+   "reg": "Malnad",
+   "cat": [
+    "nature"
+   ],
+   "best": "Oct–Feb",
+   "days": "1–2",
+   "from": "About 450 km from Bengaluru. Reach Sirsi or Kumta then a local jeep or short trek.",
+   "tag": "Black limestone rock pinnacles in the forest.",
+   "about": "Yana has two huge black rock outcrops rising above a forest in Uttara Kannada. A small Shiva temple sits at the base of one of them.",
+   "see": [
+    "Bhairaveshwara and Mohini Shikhara rocks",
+    "The forest trail to the caves",
+    "Nearby Vibhuti and Sathodi falls"
+   ],
+   "tip": "Trails can be slippery. Wear shoes with a good grip.",
+   "w": "Yana, Karnataka",
+   "img": null,
+   "bt": "short",
+   "reach": [
+    1500,
+    2800,
+    6500
+   ]
+  },
+  {
+   "id": "sringeri",
+   "ll": [
+    13.42,
+    75.25
+   ],
+   "n": "Sringeri",
+   "kn": "ಶೃಂಗೇರಿ",
+   "reg": "Malnad",
+   "cat": [
+    "pilgrim"
+   ],
+   "best": "Oct–Mar",
+   "days": "1",
+   "from": "About 340 km from Bengaluru. Buses go via Chikmagalur and Koppa.",
+   "tag": "Adi Shankaracharya's first math on the Tunga river.",
+   "about": "Sringeri is home to the Sharada Peetham, one of the four mathas founded by Adi Shankaracharya. It sits in the forested Malnad hills beside the Tunga river.",
+   "see": [
+    "Sharada Temple",
+    "Vidyashankara Temple",
+    "Tunga river ghat",
+    "Narasimha Vana"
+   ],
+   "tip": "Free meals are served at the math. Dress modestly.",
+   "w": "Sringeri",
+   "img": null,
+   "bt": "pilgrim",
+   "reach": [
+    1000,
+    1800,
+    4800
+   ]
+  },
+  {
+   "id": "dharmasthala",
+   "ll": [
+    12.95,
+    75.38
+   ],
+   "n": "Dharmasthala",
+   "kn": "ಧರ್ಮಸ್ಥಳ",
+   "reg": "Coastal Karnataka",
+   "cat": [
+    "pilgrim"
+   ],
+   "best": "Oct–Mar",
+   "days": "1",
+   "from": "About 300 km from Bengaluru. Buses go to Dharmasthala; rail stations at Mangaluru and Subramanya Road.",
+   "tag": "A pilgrimage town with free meals.",
+   "about": "Dharmasthala is known for the Manjunatha Temple, daily free meals and a large statue of Bahubali nearby. Kukke Subramanya temple is a short drive away.",
+   "see": [
+    "Manjunatha Temple",
+    "Bahubali statue at Ratnagiri",
+    "Kukke Subramanya Temple nearby",
+    "Car museum"
+   ],
+   "tip": "Dress modestly. Expect long queues on weekends and festivals.",
+   "w": "Dharmasthala",
+   "img": null,
+   "bt": "pilgrim",
+   "reach": [
+    1000,
+    1800,
+    4800
+   ]
+  },
+  {
+   "id": "karwar",
+   "ll": [
+    14.81,
+    74.13
+   ],
+   "n": "Karwar",
+   "kn": "ಕಾರವಾರ",
+   "reg": "Coastal Karnataka",
+   "cat": [
+    "beach"
+   ],
+   "best": "Oct–Mar",
+   "days": "2",
+   "from": "About 520 km from Bengaluru. Trains on the Konkan line stop at Karwar; Goa airport is about 90 km.",
+   "tag": "Quiet beaches near the Goa border.",
+   "about": "Karwar is a port town in Uttara Kannada with a calm coastline, a Rabindranath Tagore beach and islands. Devbagh is a peaceful beach and resort spot nearby.",
+   "see": [
+    "Rabindranath Tagore Beach",
+    "Devbagh Beach",
+    "Kurumgad Island",
+    "Sadashivgad Fort"
+   ],
+   "tip": "Fresh fish and prawn meals are very good value. The monsoon here is heavy, so travel from October.",
+   "w": "Karwar",
+   "img": null,
+   "bt": "beach",
+   "reach": [
+    1600,
+    3000,
+    7000
+   ]
+  },
+  {
+   "id": "somanathapura",
+   "ll": [
+    12.27,
+    76.88
+   ],
+   "n": "Somanathapura",
+   "kn": "ಸೋಮನಾಥಪುರ",
+   "reg": "South Karnataka",
+   "cat": [
+    "heritage"
+   ],
+   "best": "Oct–Mar",
+   "days": "1",
+   "from": "About 140 km from Bengaluru and 35 km from Mysuru. Reach by road via T Narasipura.",
+   "tag": "A perfect small Hoysala temple.",
+   "about": "The Chennakeshava Temple at Somanathapura is a star-shaped Hoysala temple covered in sculpture. It is part of the UNESCO listing for the sacred ensembles of the Hoysalas.",
+   "see": [
+    "Chennakeshava Temple",
+    "Talakadu sand dunes and temples nearby"
+   ],
+   "tip": "It is quiet and small, so 1–2 hours is enough. Pair it with Mysuru.",
+   "w": "Somanathapura",
+   "img": null,
+   "bt": "heritage",
+   "reach": [
+    500,
+    1000,
+    3200
+   ]
+  }
+ ]
+}

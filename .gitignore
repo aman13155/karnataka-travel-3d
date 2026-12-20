@@ -1,0 +1,4 @@
+backend/data/trips.sqlite3
+__pycache__/
+node_modules/
+public/vendor/

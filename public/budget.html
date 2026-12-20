@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Budget Planner — Karnataka Tourism</title>
+  <meta name="description" content="Pick places and days, choose a travel style and see a detailed budget for stay, food, transport and entry.">
+  <meta name="theme-color" content="#070b16">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Sans+Kannada:wght@400;500;700&amp;family=Noto+Sans+Devanagari:wght@400;500;700&amp;family=Anek+Kannada:wdth,wght@75..125,100..800&amp;family=Anek+Devanagari:wdth,wght@75..125,100..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/early.js"></script>
+</head>
+<body>
+  <!-- 3D background (WebGL). Falls back to a CSS gradient if WebGL is unavailable. -->
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+
+  <div class="utility">
+    <a class="skip" href="#main">Skip to content</a>
+    <a class="sos" href="support.html">Help</a>
+    <span class="util-label">Text size</span>
+    <div class="size-btns" role="group" aria-label="Text size">
+      <button type="button" data-size="-1" aria-label="Smaller text">A-</button>
+      <button type="button" data-size="0" aria-label="Normal text">A</button>
+      <button type="button" data-size="1" aria-label="Larger text">A+</button>
+    </div>
+    <button type="button" id="contrastBtn" aria-pressed="false">High contrast</button>
+  </div>
+
+  <header>
+    <nav class="navbar" aria-label="Main">
+      <a class="logo" href="index.html">Karnataka Tourism</a>
+      <select class="lang" id="langSelect" aria-label="Language" data-no-i18n></select>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="places.html">Places</a></li>
+        <li><a href="treks.html">Treks</a></li>
+        <li><a href="budget.html" class="active" aria-current="page">Budget</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="support.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="pbanner" style="--bg:url('/images/gokarna.jpg')"><div class="band-in"><p class="band-line">Know the cost before you go</p><p class="band-sub">Stay, food, travel and entry, day by day.</p></div></div>
+    <section class="content reveal in">
+      <h2>Trip budget planner</h2>
+      <p>Choose places and days, then pick a travel style. The total updates as you change things, and the link in your address bar saves the plan so you can share it.</p>
+    </section>
+    <section class="section" id="budgetApp">
+      <div class="section-inner">
+        <h3>Ready-made trips</h3>
+        <div class="chips" id="bpPresets"></div>
+        <div class="bp-grid">
+          <div class="bp-left">
+            <h3>Places and days</h3>
+            <div id="bpList" class="bp-list"></div>
+          </div>
+          <div class="bp-right">
+            <div class="bp-opts">
+              <fieldset><legend>Travel style</legend><div id="bpTier" class="tier"></div></fieldset>
+              <label>Travellers <input type="number" id="bpPeople" min="1" max="20" value="2"></label>
+              <label class="check"><input type="checkbox" id="bpTravel" checked> Include getting there from Bengaluru</label>
+              <label class="check"><input type="checkbox" id="bpBuffer" checked> Add 10% for extras</label>
+            </div>
+            <div class="bp-sum" id="bpSum" aria-live="polite"></div>
+            <div class="bp-bar" id="bpBar" aria-hidden="true"></div>
+            <ul class="bp-legend" id="bpLegend"></ul>
+            <div class="table-wrap"><table class="budget-table" id="bpOut"></table></div>
+            <p class="actions"><button type="button" class="btn" id="bpCopy">Copy plan link</button> <button type="button" class="btn ghost" id="bpPrint">Print</button></p>
+            <p class="src">What each style means: Budget is hostels, basic rooms and local buses. Comfort is mid-range hotels and homestays with cabs. Luxury is resorts, jungle lodges and private cars. These are planning estimates, not quotes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="photostrip" aria-hidden="true"><div class="ps-track"><img src="images/hampi.jpg" alt="" loading="lazy"><img src="images/jog-falls.jpg" alt="" loading="lazy"><img src="images/gokarna.jpg" alt="" loading="lazy"><img src="images/badami.jpg" alt="" loading="lazy"><img src="images/chikmagalur.jpg" alt="" loading="lazy"><img src="images/nandi-hills.jpg" alt="" loading="lazy"><img src="images/udupi-ritual.jpg" alt="" loading="lazy"><img src="images/wildlife.jpg" alt="" loading="lazy"><img src="images/kayaking.jpg" alt="" loading="lazy"><img src="images/temple-gopuram.jpg" alt="" loading="lazy"><img src="images/bengaluru.jpg" alt="" loading="lazy"><img src="images/hampi.jpg" alt="" loading="lazy"><img src="images/jog-falls.jpg" alt="" loading="lazy"><img src="images/gokarna.jpg" alt="" loading="lazy"><img src="images/badami.jpg" alt="" loading="lazy"><img src="images/chikmagalur.jpg" alt="" loading="lazy"><img src="images/nandi-hills.jpg" alt="" loading="lazy"><img src="images/udupi-ritual.jpg" alt="" loading="lazy"><img src="images/wildlife.jpg" alt="" loading="lazy"><img src="images/kayaking.jpg" alt="" loading="lazy"><img src="images/temple-gopuram.jpg" alt="" loading="lazy"><img src="images/bengaluru.jpg" alt="" loading="lazy"></div></div>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Karnataka Tourism | All Rights Reserved</p>
+  </footer>
+
+  <script src="js/i18n-data.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/cinema.js" defer></script>
+  <script src="js/gsap-fx.js" defer></script>
+  <script src="js/places-data.js" defer></script>
+  <script src="js/places.js" defer></script>
+  <script src="js/scene3d.js" defer></script>
+  <script src="js/boot3d.js" defer></script>
+</body>
+</html>

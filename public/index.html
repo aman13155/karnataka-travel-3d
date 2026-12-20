@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karnataka Tourism — Top Places, Photos and Trip Budgets</title>
+  <meta name="description" content="Explore Karnataka: Hampi, Mysore Palace, Jog Falls, Coorg, Gokarna and Bandipur. Plan your trip and budget.">
+  <meta name="theme-color" content="#070b16">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Sans+Kannada:wght@400;500;700&amp;family=Noto+Sans+Devanagari:wght@400;500;700&amp;family=Anek+Kannada:wdth,wght@75..125,100..800&amp;family=Anek+Devanagari:wdth,wght@75..125,100..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/early.js"></script>
+</head>
+<body>
+  <!-- 3D background (WebGL). Falls back to a CSS gradient if WebGL is unavailable. -->
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+
+  <div class="utility">
+    <a class="skip" href="#main">Skip to content</a>
+    <a class="sos" href="support.html">Help</a>
+    <span class="util-label">Text size</span>
+    <div class="size-btns" role="group" aria-label="Text size">
+      <button type="button" data-size="-1" aria-label="Smaller text">A-</button>
+      <button type="button" data-size="0" aria-label="Normal text">A</button>
+      <button type="button" data-size="1" aria-label="Larger text">A+</button>
+    </div>
+    <button type="button" id="contrastBtn" aria-pressed="false">High contrast</button>
+  </div>
+
+  <header>
+    <nav class="navbar" aria-label="Main">
+      <a class="logo" href="index.html">Karnataka Tourism</a>
+      <select class="lang" id="langSelect" aria-label="Language" data-no-i18n></select>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="places.html">Places</a></li>
+        <li><a href="treks.html">Treks</a></li>
+        <li><a href="budget.html">Budget</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="support.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero: the 3D carousel is drawn by js/gl.js on the canvas behind this section -->
+    <section class="hero" data-ring>
+      <div class="horizon" aria-hidden="true">
+  <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="paint" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency=".014" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .8  0 0 0 .5 -.12"/></filter>
+      <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+      <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14233d"/><stop offset=".3" stop-color="#34396a"/><stop offset=".55" stop-color="#b24f78"/><stop offset=".78" stop-color="#ff8a63"/><stop offset="1" stop-color="#ffc98a"/></linearGradient>
+      <radialGradient id="sg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff4d6"/><stop offset=".25" stop-color="#ffc98a" stop-opacity=".85"/><stop offset="1" stop-color="#ff7d5c" stop-opacity="0"/></radialGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a78"/><stop offset=".08" stop-color="#2cc0c9"/><stop offset=".55" stop-color="#0f8fae"/><stop offset="1" stop-color="#0a5879"/></linearGradient>
+      <linearGradient id="rf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe0a8" stop-opacity=".95"/><stop offset="1" stop-color="#ffb27a" stop-opacity="0"/></linearGradient>
+      <linearGradient id="cl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffc08e"/><stop offset=".55" stop-color="#e8946f"/><stop offset="1" stop-color="#b5566a"/></linearGradient>
+      <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a7a52"/><stop offset=".5" stop-color="#17543f"/><stop offset="1" stop-color="#0b2e2e"/></linearGradient>
+      <linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b7cae"/><stop offset="1" stop-color="#e3a2a0"/></linearGradient>
+      <linearGradient id="path" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4c39b"/><stop offset="1" stop-color="#c98563"/></linearGradient>
+      <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c1830" stop-opacity=".78"/><stop offset=".55" stop-color="#0c1830" stop-opacity=".25"/><stop offset="1" stop-color="#0c1830" stop-opacity="0"/></linearGradient>
+    </defs>
+    <g filter="url(#paint)">
+    <rect width="1600" height="620" fill="url(#sk)"/>
+    <g class="hz-stars" fill="#fff"><circle cx="331" cy="77" r="1.0" opacity="0.42"/><circle cx="840" cy="48" r="1.0" opacity="0.43"/><circle cx="519" cy="109" r="0.6" opacity="0.62"/><circle cx="71" cy="123" r="0.7" opacity="0.61"/><circle cx="846" cy="63" r="1.5" opacity="0.72"/><circle cx="596" cy="31" r="1.2" opacity="0.60"/><circle cx="999" cy="113" r="0.6" opacity="0.83"/><circle cx="296" cy="214" r="0.7" opacity="0.46"/><circle cx="315" cy="92" r="0.7" opacity="0.69"/><circle cx="192" cy="190" r="0.7" opacity="0.76"/><circle cx="577" cy="30" r="1.2" opacity="0.65"/><circle cx="544" cy="218" r="1.4" opacity="0.63"/><circle cx="945" cy="232" r="1.0" opacity="0.52"/><circle cx="184" cy="124" r="0.7" opacity="0.55"/><circle cx="506" cy="175" r="1.3" opacity="0.54"/><circle cx="74" cy="60" r="1.1" opacity="0.48"/><circle cx="350" cy="77" r="1.5" opacity="0.61"/><circle cx="985" cy="39" r="1.4" opacity="0.69"/><circle cx="896" cy="160" r="0.9" opacity="0.58"/><circle cx="508" cy="233" r="0.7" opacity="0.45"/><circle cx="276" cy="242" r="1.3" opacity="0.43"/><circle cx="748" cy="158" r="1.2" opacity="0.90"/><circle cx="841" cy="228" r="0.9" opacity="0.59"/><circle cx="684" cy="177" r="0.6" opacity="0.63"/><circle cx="172" cy="59" r="1.1" opacity="0.51"/><circle cx="294" cy="66" r="1.3" opacity="0.60"/><circle cx="938" cy="254" r="0.7" opacity="0.62"/><circle cx="562" cy="142" r="1.5" opacity="0.81"/><circle cx="884" cy="142" r="1.3" opacity="0.89"/><circle cx="699" cy="194" r="1.6" opacity="0.48"/><circle cx="180" cy="77" r="0.8" opacity="0.52"/><circle cx="496" cy="93" r="0.9" opacity="0.40"/><circle cx="429" cy="189" r="1.2" opacity="0.56"/><circle cx="128" cy="27" r="1.1" opacity="0.84"/><circle cx="974" cy="200" r="1.0" opacity="0.60"/><circle cx="493" cy="205" r="0.7" opacity="0.43"/><circle cx="213" cy="225" r="0.8" opacity="0.57"/><circle cx="53" cy="52" r="0.6" opacity="0.48"/><circle cx="103" cy="186" r="1.2" opacity="0.44"/><circle cx="212" cy="192" r="0.7" opacity="0.53"/><circle cx="355" cy="186" r="1.1" opacity="0.46"/><circle cx="499" cy="238" r="1.1" opacity="0.56"/><circle cx="147" cy="52" r="1.3" opacity="0.77"/><circle cx="490" cy="82" r="1.1" opacity="0.50"/><circle cx="974" cy="185" r="0.7" opacity="0.67"/></g>
+    <g class="hz-l hz-sun" data-d="3"><circle cx="900" cy="545" r="330" fill="url(#sg)"/><circle cx="900" cy="548" r="30" fill="#fff6dc"/></g>
+    <g class="hz-l hz-cloud" data-d="6">
+      <g fill="#e0708a" opacity=".9"><ellipse cx="1190" cy="150" rx="210" ry="48"/><ellipse cx="1330" cy="110" rx="150" ry="60"/><ellipse cx="1090" cy="190" rx="130" ry="30"/></g>
+      <g fill="#ffcba5"><ellipse cx="1210" cy="125" rx="190" ry="40"/><ellipse cx="1340" cy="85" rx="130" ry="46"/><ellipse cx="1120" cy="165" rx="110" ry="22"/><ellipse cx="760" cy="330" rx="150" ry="12" opacity=".6"/><ellipse cx="560" cy="380" rx="110" ry="9" opacity=".5"/></g>
+    </g>
+    <g class="hz-l" data-d="8"><path d="M380 570 L470 515 L520 528 L580 485 L650 535 L720 525 L800 565 L800 575 L380 575Z" fill="url(#mt)"/><path d="M1060 575 L1150 540 L1230 555 L1290 530 L1360 575Z" fill="#c789a4" opacity=".8"/></g>
+    <g class="hz-l" data-d="12"><rect y="558" width="1600" height="342" fill="url(#sea)"/>
+      <rect x="865" y="560" width="70" height="230" fill="url(#rf)" filter="url(#soft)"/><rect x="793" y="769" width="43" height="2" rx="1" fill="#ffe9c4" opacity="0.27"/><rect x="1109" y="796" width="15" height="2" rx="1" fill="#ffe9c4" opacity="0.43"/><rect x="913" y="707" width="33" height="2" rx="1" fill="#ffe9c4" opacity="0.51"/><rect x="962" y="772" width="24" height="2" rx="1" fill="#ffe9c4" opacity="0.36"/><rect x="1178" y="703" width="31" height="2" rx="1" fill="#ffe9c4" opacity="0.40"/><rect x="1093" y="782" width="22" height="2" rx="1" fill="#ffe9c4" opacity="0.47"/><rect x="1198" y="677" width="24" height="2" rx="1" fill="#ffe9c4" opacity="0.23"/><rect x="1032" y="666" width="11" height="2" rx="1" fill="#ffe9c4" opacity="0.55"/><rect x="1184" y="646" width="40" height="2" rx="1" fill="#ffe9c4" opacity="0.25"/><rect x="1134" y="729" width="32" height="2" rx="1" fill="#ffe9c4" opacity="0.33"/><rect x="1259" y="760" width="32" height="2" rx="1" fill="#ffe9c4" opacity="0.53"/><rect x="966" y="595" width="24" height="2" rx="1" fill="#ffe9c4" opacity="0.19"/><rect x="1020" y="625" width="31" height="2" rx="1" fill="#ffe9c4" opacity="0.23"/><rect x="1099" y="731" width="10" height="2" rx="1" fill="#ffe9c4" opacity="0.34"/><rect x="1114" y="663" width="15" height="2" rx="1" fill="#ffe9c4" opacity="0.48"/><rect x="841" y="674" width="22" height="2" rx="1" fill="#ffe9c4" opacity="0.34"/><rect x="871" y="686" width="31" height="2" rx="1" fill="#ffe9c4" opacity="0.18"/><rect x="1149" y="676" width="39" height="2" rx="1" fill="#ffe9c4" opacity="0.31"/><rect x="823" y="760" width="20" height="2" rx="1" fill="#ffe9c4" opacity="0.22"/><rect x="845" y="582" width="19" height="2" rx="1" fill="#ffe9c4" opacity="0.39"/><rect x="1018" y="781" width="19" height="2" rx="1" fill="#ffe9c4" opacity="0.39"/><rect x="1085" y="696" width="32" height="2" rx="1" fill="#ffe9c4" opacity="0.21"/><rect x="1060" y="608" width="11" height="2" rx="1" fill="#ffe9c4" opacity="0.16"/><rect x="1151" y="741" width="16" height="2" rx="1" fill="#ffe9c4" opacity="0.36"/><rect x="1258" y="610" width="37" height="2" rx="1" fill="#ffe9c4" opacity="0.54"/><rect x="879" y="786" width="23" height="2" rx="1" fill="#ffe9c4" opacity="0.16"/><rect x="888" y="649" width="42" height="2" rx="1" fill="#ffe9c4" opacity="0.25"/><rect x="1080" y="658" width="26" height="2" rx="1" fill="#ffe9c4" opacity="0.37"/><rect x="1207" y="608" width="13" height="2" rx="1" fill="#ffe9c4" opacity="0.51"/><rect x="961" y="692" width="43" height="2" rx="1" fill="#ffe9c4" opacity="0.32"/><rect x="1249" y="799" width="42" height="2" rx="1" fill="#ffe9c4" opacity="0.20"/><rect x="857" y="709" width="42" height="2" rx="1" fill="#ffe9c4" opacity="0.16"/><rect x="1005" y="773" width="21" height="2" rx="1" fill="#ffe9c4" opacity="0.39"/><rect x="1177" y="779" width="19" height="2" rx="1" fill="#ffe9c4" opacity="0.22"/><rect x="1022" y="733" width="17" height="2" rx="1" fill="#ffe9c4" opacity="0.37"/><rect x="946" y="749" width="43" height="2" rx="1" fill="#ffe9c4" opacity="0.36"/><rect x="1027" y="775" width="16" height="2" rx="1" fill="#ffe9c4" opacity="0.50"/><rect x="809" y="638" width="22" height="2" rx="1" fill="#ffe9c4" opacity="0.26"/><rect x="1175" y="600" width="42" height="2" rx="1" fill="#ffe9c4" opacity="0.33"/><rect x="794" y="769" width="14" height="2" rx="1" fill="#ffe9c4" opacity="0.33"/><rect x="1093" y="704" width="42" height="2" rx="1" fill="#ffe9c4" opacity="0.23"/><rect x="921" y="690" width="42" height="2" rx="1" fill="#ffe9c4" opacity="0.36"/><rect x="1024" y="704" width="25" height="2" rx="1" fill="#ffe9c4" opacity="0.43"/><rect x="1228" y="799" width="26" height="2" rx="1" fill="#ffe9c4" opacity="0.52"/><rect x="1237" y="626" width="38" height="2" rx="1" fill="#ffe9c4" opacity="0.20"/><rect x="842" y="675" width="38" height="2" rx="1" fill="#ffe9c4" opacity="0.28"/><rect x="1123" y="636" width="37" height="2" rx="1" fill="#ffe9c4" opacity="0.18"/><rect x="1122" y="652" width="17" height="2" rx="1" fill="#ffe9c4" opacity="0.51"/><rect x="859" y="758" width="33" height="2" rx="1" fill="#ffe9c4" opacity="0.21"/><rect x="1232" y="610" width="39" height="2" rx="1" fill="#ffe9c4" opacity="0.24"/><rect x="828" y="676" width="41" height="2" rx="1" fill="#ffe9c4" opacity="0.22"/><rect x="1121" y="788" width="24" height="2" rx="1" fill="#ffe9c4" opacity="0.21"/><rect x="1000" y="706" width="35" height="2" rx="1" fill="#ffe9c4" opacity="0.29"/><rect x="880" y="666" width="30" height="2" rx="1" fill="#ffe9c4" opacity="0.19"/><rect x="967" y="579" width="31" height="2" rx="1" fill="#ffe9c4" opacity="0.37"/><rect x="1005" y="755" width="11" height="2" rx="1" fill="#ffe9c4" opacity="0.30"/><rect x="1044" y="734" width="28" height="2" rx="1" fill="#ffe9c4" opacity="0.35"/><rect x="812" y="603" width="24" height="2" rx="1" fill="#ffe9c4" opacity="0.54"/><rect x="833" y="596" width="26" height="2" rx="1" fill="#ffe9c4" opacity="0.26"/><rect x="1243" y="774" width="21" height="2" rx="1" fill="#ffe9c4" opacity="0.26"/><path d="M692 816 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.27"/><path d="M1252 732 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.19"/><path d="M1109 863 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.22"/><path d="M1277 767 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.14"/><path d="M618 693 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.20"/><path d="M634 737 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.29"/><path d="M1209 645 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.26"/><path d="M645 713 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.13"/><path d="M1443 662 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.20"/><path d="M907 813 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.29"/><path d="M834 666 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.13"/><path d="M1286 722 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.29"/><path d="M725 734 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.13"/><path d="M766 759 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.23"/><path d="M1103 705 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.17"/><path d="M1072 691 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.17"/><path d="M1382 609 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.30"/><path d="M597 607 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.12"/><path d="M1077 697 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.21"/><path d="M811 828 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.14"/><path d="M1398 821 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.24"/><path d="M1119 801 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.29"/><path d="M875 710 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.30"/><path d="M910 701 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.27"/><path d="M1283 671 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.19"/><path d="M915 627 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.27"/><path d="M574 636 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.23"/><path d="M1460 730 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.20"/><path d="M616 643 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.24"/><path d="M950 859 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.24"/><path d="M848 724 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.24"/><path d="M606 835 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.15"/><path d="M835 828 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.12"/><path d="M932 768 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.30"/><path d="M1120 765 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.16"/><path d="M1463 758 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.16"/><path d="M747 600 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.18"/><path d="M645 843 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.17"/><path d="M1231 702 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.16"/><path d="M1354 602 q30 -6 60 0 t60 0" stroke="#7fe6ea" stroke-width="2" fill="none" opacity="0.14"/></g>
+    <g class="hz-l" data-d="16"><g transform="translate(30,0)">
+      <path d="M960 660 C 985 575 1075 500 1125 400 C 1160 330 1190 290 1230 262 L1330 232 L1450 200 L1600 160 L1600 665 Z" fill="url(#cl)"/>
+      <path d="M1130 420 C1180 360 1215 340 1236 300 L1250 520 L1190 600 L1140 640Z" fill="#ffd0a0" opacity=".55"/>
+      <path d="M1300 250 L1330 640 L1370 650 L1360 300Z M1440 210 L1470 650 L1520 660 L1500 200Z" fill="#8a3f5e" opacity=".35"/>
+      <path d="M1000 660 L960 700 L1100 700 L1180 690 L1600 700 L1600 640 L1120 650Z" fill="#a24d62"/>
+      <g><circle cx="1145" cy="226" r="30.7" fill="#245a37"/><circle cx="1204" cy="226" r="31.4" fill="#2f6b3c"/><circle cx="1161" cy="222" r="19.8" fill="#3f8a4a"/><circle cx="1455" cy="229" r="19.6" fill="#2f6b3c"/><circle cx="1469" cy="241" r="22.5" fill="#3f8a4a"/><circle cx="1474" cy="258" r="20.2" fill="#245a37"/><circle cx="1227" cy="243" r="33.6" fill="#2f6b3c"/><circle cx="1365" cy="251" r="33.7" fill="#2f6b3c"/><circle cx="1258" cy="263" r="26.6" fill="#245a37"/><circle cx="1240" cy="233" r="33.5" fill="#2f6b3c"/><circle cx="1607" cy="235" r="22.8" fill="#3f8a4a"/><circle cx="1080" cy="252" r="22.2" fill="#3f8a4a"/><circle cx="1256" cy="258" r="18.1" fill="#245a37"/><circle cx="1310" cy="234" r="23.7" fill="#3f8a4a"/><circle cx="1163" cy="242" r="25.7" fill="#245a37"/><circle cx="1398" cy="251" r="33.0" fill="#245a37"/><circle cx="1211" cy="252" r="26.8" fill="#3f8a4a"/><circle cx="1178" cy="254" r="18.1" fill="#2f6b3c"/><circle cx="1267" cy="222" r="33.3" fill="#2f6b3c"/><circle cx="1340" cy="217" r="33.1" fill="#3f8a4a"/><circle cx="1047" cy="238" r="22.0" fill="#3f8a4a"/><circle cx="1532" cy="253" r="30.8" fill="#3f8a4a"/><circle cx="1614" cy="245" r="19.5" fill="#3f8a4a"/><circle cx="1150" cy="239" r="20.4" fill="#3f8a4a"/><circle cx="1527" cy="232" r="23.0" fill="#3f8a4a"/><circle cx="1238" cy="260" r="28.0" fill="#245a37"/></g>
+      <g><rect x="1326" y="140" width="26" height="86" fill="#fff4e2"/><rect x="1326" y="165" width="26" height="14" fill="#d93f3f"/><rect x="1326" y="195" width="26" height="14" fill="#d93f3f"/><rect x="1322" y="128" width="34" height="14" fill="#2a2f4a"/><path d="M1320 128 L1339 108 L1358 128Z" fill="#d93f3f"/><rect x="1310" y="224" width="58" height="12" fill="#f4dcc0"/></g>
+      <path d="M900 680 C910 650 935 640 960 655 L975 690Z M1040 700 C1060 668 1100 665 1125 695Z" fill="#7e4a5c"/><path d="M880 690 C895 668 925 668 940 690Z" fill="#5d3a52"/>
+    </g></g>
+    <g class="hz-l" data-d="22">
+      <path d="M-60 900 L-60 470 C80 430 240 455 380 520 C470 555 560 610 650 672 L700 720 L700 900Z" fill="url(#hill)"/>
+      <g><rect x="420" y="540" width="34" height="22" fill="#f4d9b8"/><path d="M417 540 l20 -13 l20 13 z" fill="#d1583a"/></g><g><rect x="462" y="556" width="28" height="20" fill="#f4d9b8"/><path d="M459 556 l17 -12 l17 12 z" fill="#d1583a"/></g><g><rect x="250" y="520" width="30" height="20" fill="#f4d9b8"/><path d="M247 520 l18 -12 l18 12 z" fill="#d1583a"/></g><g><rect x="500" y="590" width="36" height="22" fill="#f4d9b8"/><path d="M497 590 l21 -13 l21 13 z" fill="#d1583a"/></g><g><rect x="190" y="540" width="26" height="18" fill="#f4d9b8"/><path d="M187 540 l16 -11 l16 11 z" fill="#d1583a"/></g>
+      <g><rect x="296" y="470" width="104" height="52" fill="#f2c9a0"/><rect x="352" y="470" width="48" height="52" fill="#d89a78"/>
+      <rect x="306" y="440" width="84" height="30" fill="#f2c9a0"/><rect x="354" y="440" width="36" height="30" fill="#d89a78"/>
+      <rect x="318" y="418" width="60" height="22" fill="#f2c9a0"/><rect x="356" y="418" width="22" height="22" fill="#d89a78"/>
+      <rect x="330" y="402" width="36" height="16" fill="#f2c9a0"/><rect x="350" y="402" width="16" height="16" fill="#d89a78"/>
+      <path d="M332 402 L348 380 L364 402Z" fill="#d1583a"/><rect x="347" y="368" width="2" height="14" fill="#f6d27a"/><circle cx="348" cy="366" r="4" fill="#f6d27a"/>
+      <rect x="330" y="494" width="22" height="28" rx="11" fill="#6b3a3a"/></g>
+      <path d="M200 545 Q195 462 176 395" stroke="#3b2a22" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M176 395 Q137 380 98 432 Q137 397 176 395 Z" fill="#1c6b4a"/><path d="M176 395 Q142 365 107 406 Q142 382 176 395 Z" fill="#2b8a55"/><path d="M176 395 Q150 352 125 381 Q150 369 176 395 Z" fill="#1c6b4a"/><path d="M176 395 Q161 349 147 368 Q161 366 176 395 Z" fill="#2b8a55"/><path d="M176 395 Q175 335 175 341 Q175 352 176 395 Z" fill="#1c6b4a"/><path d="M176 395 Q191 346 205 364 Q191 363 176 395 Z" fill="#1c6b4a"/><path d="M176 395 Q200 355 223 383 Q200 372 176 395 Z" fill="#2b8a55"/><path d="M176 395 Q204 364 232 398 Q204 381 176 395 Z" fill="#14523f"/><path d="M176 395 Q216 373 256 424 Q216 390 176 395 Z" fill="#14523f"/><path d="M560 640 Q565 546 586 470" stroke="#3b2a22" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M586 470 Q540 446 494 503 Q540 463 586 470 Z" fill="#1c6b4a"/><path d="M586 470 Q548 439 511 484 Q548 456 586 470 Z" fill="#1c6b4a"/><path d="M586 470 Q556 417 525 449 Q556 434 586 470 Z" fill="#2b8a55"/><path d="M586 470 Q569 416 553 436 Q569 433 586 470 Z" fill="#1c6b4a"/><path d="M586 470 Q587 413 587 420 Q587 430 586 470 Z" fill="#2b8a55"/><path d="M586 470 Q605 406 624 428 Q605 423 586 470 Z" fill="#14523f"/><path d="M586 470 Q619 423 652 459 Q619 440 586 470 Z" fill="#2b8a55"/><path d="M586 470 Q629 432 673 481 Q629 449 586 470 Z" fill="#1c6b4a"/><path d="M586 470 Q632 449 677 507 Q632 466 586 470 Z" fill="#2b8a55"/><path d="M150 600 Q153 534 168 480" stroke="#3b2a22" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M168 480 Q139 466 111 506 Q139 483 168 480 Z" fill="#2b8a55"/><path d="M168 480 Q142 451 116 483 Q142 468 168 480 Z" fill="#14523f"/><path d="M168 480 Q149 449 129 473 Q149 466 168 480 Z" fill="#2b8a55"/><path d="M168 480 Q156 439 144 456 Q156 456 168 480 Z" fill="#14523f"/><path d="M168 480 Q168 429 168 436 Q168 446 168 480 Z" fill="#2b8a55"/><path d="M168 480 Q180 431 193 448 Q180 448 168 480 Z" fill="#1c6b4a"/><path d="M168 480 Q192 440 217 468 Q192 457 168 480 Z" fill="#14523f"/><path d="M168 480 Q191 455 214 485 Q191 472 168 480 Z" fill="#1c6b4a"/><path d="M168 480 Q201 462 233 505 Q201 479 168 480 Z" fill="#1c6b4a"/>
+    </g>
+    <g class="hz-l" data-d="30">
+      <path d="M300 900 C340 800 390 720 520 668 L575 690 C470 740 440 815 478 900Z" fill="url(#path)"/>
+      <path d="M520 668 L575 690 C470 740 440 815 478 900 L504 900 C470 820 490 745 590 696 L575 676Z" fill="#a8664f"/>
+      <path d="M300 900 C340 800 390 720 520 668 L526 676 C400 730 360 812 328 900Z" fill="#8f5a4a"/>
+      <g><circle cx="69" cy="754" r="23.1" fill="#0f3b32"/><circle cx="96" cy="697" r="25.9" fill="#14503f"/><circle cx="141" cy="489" r="20.0" fill="#0b2b2a"/><circle cx="-109" cy="836" r="30.9" fill="#14503f"/><circle cx="124" cy="896" r="30.9" fill="#14503f"/><circle cx="101" cy="584" r="21.6" fill="#0b2b2a"/><circle cx="257" cy="513" r="31.3" fill="#14503f"/><circle cx="260" cy="773" r="28.1" fill="#0b2b2a"/><circle cx="61" cy="794" r="21.0" fill="#0b2b2a"/><circle cx="74" cy="664" r="21.3" fill="#0b2b2a"/><circle cx="264" cy="537" r="25.2" fill="#14503f"/><circle cx="-83" cy="737" r="24.1" fill="#0f3b32"/><circle cx="-32" cy="875" r="16.8" fill="#0f3b32"/><circle cx="-231" cy="734" r="25.3" fill="#0b2b2a"/><circle cx="-113" cy="704" r="34.0" fill="#0f3b32"/><circle cx="322" cy="769" r="27.4" fill="#14503f"/><circle cx="31" cy="815" r="29.4" fill="#14503f"/><circle cx="-29" cy="603" r="21.8" fill="#0f3b32"/><circle cx="19" cy="563" r="26.5" fill="#0f3b32"/><circle cx="269" cy="834" r="21.2" fill="#0f3b32"/><circle cx="302" cy="731" r="32.1" fill="#14503f"/><circle cx="31" cy="456" r="16.3" fill="#14503f"/><circle cx="9" cy="761" r="27.7" fill="#0b2b2a"/><circle cx="24" cy="622" r="27.1" fill="#14503f"/><circle cx="21" cy="791" r="26.8" fill="#0f3b32"/><circle cx="46" cy="699" r="16.8" fill="#0f3b32"/><circle cx="-118" cy="835" r="33.9" fill="#0b2b2a"/><circle cx="304" cy="811" r="23.6" fill="#0f3b32"/><circle cx="117" cy="718" r="29.3" fill="#0b2b2a"/><circle cx="8" cy="600" r="16.7" fill="#14503f"/><circle cx="-88" cy="615" r="16.6" fill="#0b2b2a"/><circle cx="-20" cy="901" r="27.7" fill="#0f3b32"/><circle cx="-86" cy="696" r="23.4" fill="#0f3b32"/><circle cx="99" cy="830" r="27.7" fill="#14503f"/><circle cx="163" cy="538" r="16.6" fill="#14503f"/><circle cx="56" cy="847" r="29.9" fill="#14503f"/><circle cx="137" cy="617" r="16.9" fill="#14503f"/><circle cx="-214" cy="589" r="23.3" fill="#0b2b2a"/><circle cx="-92" cy="512" r="29.4" fill="#14503f"/><circle cx="-89" cy="778" r="32.7" fill="#0b2b2a"/><circle cx="293" cy="549" r="22.1" fill="#0b2b2a"/><circle cx="-220" cy="720" r="21.7" fill="#14503f"/><circle cx="-179" cy="648" r="28.3" fill="#14503f"/><circle cx="-39" cy="802" r="24.9" fill="#14503f"/><circle cx="298" cy="635" r="16.8" fill="#0b2b2a"/><circle cx="265" cy="843" r="28.0" fill="#0f3b32"/><circle cx="230" cy="541" r="24.4" fill="#14503f"/><circle cx="53" cy="459" r="19.9" fill="#0f3b32"/><circle cx="89" cy="768" r="27.0" fill="#14503f"/><circle cx="262" cy="818" r="30.1" fill="#0f3b32"/><circle cx="-207" cy="613" r="19.6" fill="#0b2b2a"/><circle cx="-151" cy="549" r="26.1" fill="#14503f"/><circle cx="231" cy="602" r="17.4" fill="#0b2b2a"/><circle cx="-114" cy="590" r="31.6" fill="#0b2b2a"/><circle cx="69" cy="634" r="17.4" fill="#0b2b2a"/><circle cx="195" cy="609" r="22.2" fill="#0f3b32"/><circle cx="250" cy="766" r="22.9" fill="#14503f"/><circle cx="-140" cy="809" r="31.4" fill="#14503f"/><circle cx="144" cy="724" r="27.2" fill="#14503f"/><circle cx="-137" cy="668" r="31.4" fill="#14503f"/><circle cx="317" cy="768" r="19.5" fill="#14503f"/><circle cx="247" cy="612" r="18.1" fill="#0b2b2a"/><circle cx="199" cy="867" r="19.2" fill="#0f3b32"/><circle cx="-68" cy="869" r="20.7" fill="#0f3b32"/><circle cx="54" cy="663" r="21.6" fill="#0b2b2a"/><circle cx="264" cy="811" r="26.8" fill="#0b2b2a"/><circle cx="192" cy="732" r="31.3" fill="#14503f"/><circle cx="77" cy="777" r="31.6" fill="#0f3b32"/><circle cx="-45" cy="519" r="21.6" fill="#14503f"/><circle cx="105" cy="510" r="32.9" fill="#0b2b2a"/></g><g><circle cx="219" cy="794" r="13.1" fill="#c21f6a"/><circle cx="227" cy="774" r="10.8" fill="#ff7fb0"/><circle cx="79" cy="588" r="7.2" fill="#ff7fb0"/><circle cx="-147" cy="725" r="7.0" fill="#ff7fb0"/><circle cx="36" cy="837" r="11.7" fill="#e0307a"/><circle cx="97" cy="629" r="7.2" fill="#f03a86"/><circle cx="304" cy="661" r="12.5" fill="#ff7fb0"/><circle cx="31" cy="499" r="13.1" fill="#ff7fb0"/><circle cx="-85" cy="610" r="12.4" fill="#ff7fb0"/><circle cx="299" cy="590" r="10.3" fill="#f03a86"/><circle cx="132" cy="619" r="12.0" fill="#c21f6a"/><circle cx="169" cy="733" r="12.8" fill="#f03a86"/><circle cx="215" cy="597" r="13.6" fill="#ff5a9a"/><circle cx="-5" cy="802" r="14.1" fill="#f03a86"/><circle cx="-128" cy="771" r="10.8" fill="#ff7fb0"/><circle cx="-33" cy="695" r="11.4" fill="#c21f6a"/><circle cx="241" cy="738" r="7.9" fill="#ff5a9a"/><circle cx="-102" cy="633" r="10.9" fill="#e0307a"/><circle cx="-82" cy="673" r="13.8" fill="#f03a86"/><circle cx="-76" cy="577" r="8.4" fill="#f03a86"/><circle cx="64" cy="673" r="8.6" fill="#f03a86"/><circle cx="81" cy="800" r="14.6" fill="#f03a86"/><circle cx="-90" cy="810" r="12.3" fill="#f03a86"/><circle cx="79" cy="646" r="13.3" fill="#f03a86"/><circle cx="128" cy="509" r="11.5" fill="#ff7fb0"/><circle cx="231" cy="604" r="9.9" fill="#f03a86"/><circle cx="117" cy="792" r="10.9" fill="#c21f6a"/><circle cx="51" cy="654" r="11.3" fill="#f03a86"/><circle cx="-38" cy="792" r="13.4" fill="#ff5a9a"/><circle cx="-45" cy="622" r="7.7" fill="#f03a86"/><circle cx="128" cy="468" r="9.0" fill="#e0307a"/><circle cx="89" cy="664" r="7.1" fill="#c21f6a"/><circle cx="60" cy="719" r="12.0" fill="#c21f6a"/><circle cx="33" cy="733" r="9.0" fill="#ff5a9a"/><circle cx="-56" cy="509" r="9.4" fill="#c21f6a"/><circle cx="-28" cy="652" r="9.5" fill="#c21f6a"/><circle cx="-39" cy="694" r="7.9" fill="#f03a86"/><circle cx="313" cy="619" r="10.5" fill="#e0307a"/><circle cx="85" cy="781" r="7.3" fill="#ff5a9a"/><circle cx="-114" cy="700" r="10.4" fill="#ff5a9a"/><circle cx="264" cy="625" r="12.6" fill="#ff7fb0"/><circle cx="95" cy="817" r="10.2" fill="#f03a86"/><circle cx="129" cy="489" r="10.4" fill="#c21f6a"/><circle cx="144" cy="719" r="7.4" fill="#e0307a"/><circle cx="151" cy="559" r="14.5" fill="#ff5a9a"/><circle cx="-53" cy="703" r="7.1" fill="#e0307a"/><circle cx="-42" cy="597" r="14.2" fill="#ff7fb0"/><circle cx="175" cy="822" r="14.8" fill="#f03a86"/><circle cx="-100" cy="643" r="9.8" fill="#ff5a9a"/><circle cx="-161" cy="562" r="11.7" fill="#ff7fb0"/><circle cx="228" cy="755" r="9.4" fill="#ff7fb0"/><circle cx="262" cy="668" r="10.2" fill="#c21f6a"/><circle cx="176" cy="661" r="9.6" fill="#f03a86"/><circle cx="91" cy="530" r="8.7" fill="#e0307a"/><circle cx="191" cy="477" r="9.8" fill="#f03a86"/><circle cx="-197" cy="671" r="8.9" fill="#e0307a"/><circle cx="152" cy="694" r="14.3" fill="#ff5a9a"/><circle cx="43" cy="770" r="11.0" fill="#c21f6a"/><circle cx="-42" cy="740" r="9.3" fill="#f03a86"/><circle cx="100" cy="475" r="10.9" fill="#f03a86"/><circle cx="-20" cy="629" r="7.3" fill="#e0307a"/><circle cx="-129" cy="793" r="8.2" fill="#ff5a9a"/><circle cx="-50" cy="789" r="13.3" fill="#ff7fb0"/><circle cx="231" cy="722" r="11.5" fill="#c21f6a"/><circle cx="-33" cy="736" r="11.3" fill="#e0307a"/><circle cx="-72" cy="679" r="13.3" fill="#c21f6a"/><circle cx="272" cy="663" r="7.7" fill="#e0307a"/><circle cx="166" cy="484" r="8.5" fill="#f03a86"/><circle cx="-18" cy="684" r="8.3" fill="#ff5a9a"/><circle cx="190" cy="812" r="10.5" fill="#ff7fb0"/><circle cx="126" cy="505" r="13.5" fill="#f03a86"/><circle cx="56" cy="795" r="7.8" fill="#c21f6a"/><circle cx="86" cy="655" r="14.9" fill="#c21f6a"/><circle cx="38" cy="532" r="10.1" fill="#ff7fb0"/><circle cx="289" cy="727" r="14.8" fill="#ff7fb0"/><circle cx="152" cy="713" r="11.9" fill="#f03a86"/><circle cx="180" cy="543" r="9.8" fill="#ff5a9a"/><circle cx="-79" cy="620" r="9.0" fill="#e0307a"/><circle cx="93" cy="593" r="13.0" fill="#e0307a"/><circle cx="-61" cy="513" r="14.5" fill="#ff7fb0"/><circle cx="111" cy="641" r="8.5" fill="#f03a86"/><circle cx="172" cy="578" r="9.7" fill="#f03a86"/><circle cx="-119" cy="529" r="7.7" fill="#ff5a9a"/><circle cx="187" cy="663" r="7.6" fill="#f03a86"/><circle cx="209" cy="517" r="7.2" fill="#e0307a"/><circle cx="2" cy="831" r="10.9" fill="#ff5a9a"/><circle cx="245" cy="760" r="9.6" fill="#f03a86"/><circle cx="163" cy="622" r="13.2" fill="#ff5a9a"/><circle cx="124" cy="543" r="7.9" fill="#f03a86"/><circle cx="162" cy="509" r="8.0" fill="#ff5a9a"/><circle cx="216" cy="806" r="7.3" fill="#c21f6a"/><circle cx="148" cy="500" r="12.4" fill="#f03a86"/><circle cx="181" cy="497" r="12.5" fill="#ff5a9a"/><circle cx="2" cy="797" r="7.4" fill="#ff5a9a"/><circle cx="59" cy="703" r="14.7" fill="#ff7fb0"/><circle cx="719" cy="867" r="7.4" fill="#e0307a"/><circle cx="515" cy="896" r="12.7" fill="#c21f6a"/><circle cx="559" cy="903" r="7.3" fill="#ff5a9a"/><circle cx="696" cy="880" r="12.6" fill="#c21f6a"/><circle cx="451" cy="871" r="8.9" fill="#e0307a"/><circle cx="630" cy="858" r="13.5" fill="#ff7fb0"/><circle cx="418" cy="902" r="8.2" fill="#ff5a9a"/><circle cx="562" cy="888" r="9.3" fill="#ff5a9a"/><circle cx="458" cy="878" r="10.6" fill="#ff5a9a"/><circle cx="673" cy="879" r="9.9" fill="#c21f6a"/><circle cx="585" cy="851" r="13.9" fill="#ff7fb0"/><circle cx="638" cy="917" r="12.0" fill="#ff7fb0"/><circle cx="512" cy="859" r="9.0" fill="#ff7fb0"/><circle cx="405" cy="880" r="9.5" fill="#ff7fb0"/><circle cx="653" cy="860" r="11.0" fill="#ff7fb0"/><circle cx="480" cy="882" r="9.3" fill="#ff5a9a"/><circle cx="655" cy="852" r="12.4" fill="#ff7fb0"/><circle cx="499" cy="926" r="11.9" fill="#ff7fb0"/><circle cx="531" cy="901" r="10.6" fill="#e0307a"/><circle cx="581" cy="851" r="7.1" fill="#ff5a9a"/><circle cx="615" cy="880" r="11.0" fill="#e0307a"/><circle cx="548" cy="904" r="13.1" fill="#e0307a"/><circle cx="562" cy="862" r="8.9" fill="#ff5a9a"/><circle cx="599" cy="876" r="13.3" fill="#e0307a"/><circle cx="656" cy="890" r="8.7" fill="#e0307a"/><circle cx="704" cy="904" r="7.2" fill="#e0307a"/><circle cx="518" cy="893" r="13.6" fill="#ff5a9a"/><circle cx="553" cy="880" r="11.1" fill="#ff5a9a"/><circle cx="579" cy="888" r="9.4" fill="#e0307a"/><circle cx="533" cy="914" r="9.2" fill="#e0307a"/><circle cx="680" cy="855" r="13.0" fill="#ff5a9a"/><circle cx="480" cy="884" r="11.6" fill="#c21f6a"/><circle cx="574" cy="873" r="12.5" fill="#ff5a9a"/><circle cx="411" cy="875" r="10.4" fill="#c21f6a"/><circle cx="663" cy="918" r="8.8" fill="#ff7fb0"/><circle cx="479" cy="846" r="13.7" fill="#e0307a"/><circle cx="559" cy="898" r="8.2" fill="#ff7fb0"/><circle cx="480" cy="853" r="13.9" fill="#e0307a"/><circle cx="642" cy="879" r="10.1" fill="#c21f6a"/><circle cx="631" cy="892" r="12.5" fill="#c21f6a"/><circle cx="24" cy="564" r="7.8" fill="#ff5a9a"/><circle cx="7" cy="509" r="6.1" fill="#ff5a9a"/><circle cx="18" cy="549" r="11.0" fill="#ff5a9a"/><circle cx="-30" cy="509" r="8.0" fill="#e0307a"/><circle cx="23" cy="543" r="10.6" fill="#ff5a9a"/><circle cx="17" cy="471" r="6.3" fill="#e0307a"/><circle cx="16" cy="530" r="10.3" fill="#ff5a9a"/><circle cx="-36" cy="488" r="7.9" fill="#ff5a9a"/><circle cx="-29" cy="553" r="8.2" fill="#e0307a"/><circle cx="36" cy="507" r="6.7" fill="#e0307a"/><circle cx="17" cy="569" r="9.9" fill="#ff5a9a"/><circle cx="-36" cy="546" r="8.9" fill="#ff5a9a"/><circle cx="-38" cy="491" r="9.4" fill="#e0307a"/><circle cx="63" cy="473" r="9.4" fill="#e0307a"/><circle cx="7" cy="488" r="8.7" fill="#e0307a"/><circle cx="13" cy="493" r="10.2" fill="#ff5a9a"/><circle cx="16" cy="535" r="10.3" fill="#ff5a9a"/><circle cx="73" cy="548" r="8.1" fill="#e0307a"/></g>
+    </g>
+    <g class="hz-l" data-d="10"><path d="M850 650 L850 590 L880 650Z M888 650 L888 600 L916 650Z" fill="#fff3e0"/><path d="M830 652 L930 652 L915 668 L848 668Z" fill="#3a2a35"/><rect x="838" y="672" width="80" height="22" fill="#fff" opacity=".15" filter="url(#soft)"/></g>
+    <g class="hz-l" data-d="40" opacity=".95">
+      <path d="M1560 900 Q1523 732 1360 676 Q1397 844 1560 900 Z" fill="#0b3b33"/><path d="M1600 880 Q1490 726 1302 739 Q1411 893 1600 880 Z" fill="#0f4d3d"/><path d="M1500 900 Q1525 765 1422 673 Q1398 808 1500 900 Z" fill="#1c6a4c"/><path d="M1600 900 Q1482 810 1343 863 Q1461 954 1600 900 Z" fill="#0b3b33"/><path d="M1440 900 Q1438 808 1359 762 Q1361 854 1440 900 Z" fill="#14523f"/>
+    </g>
+    <g class="hz-birds" stroke="#fff7ee" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M820 160 q14 -14 28 0 q14 -14 28 0"/><path d="M930 215 q10 -10 20 0 q10 -10 20 0"/><path d="M760 255 q8 -8 16 0 q8 -8 16 0"/></g>
+    </g>
+    <rect width="1600" height="900" fill="url(#txt)"/>
+    <rect width="1600" height="900" filter="url(#grain)" opacity=".5"/>
+  </svg>
+</div>
+      <div class="hero-fallback" aria-hidden="true">
+        <img src="images/hampi.jpg" alt=""><img src="images/bengaluru.jpg" alt="">
+        <img src="images/gokarna.jpg" alt=""><img src="images/jog-falls.jpg" alt="">
+      </div>
+      <div class="hero-content">
+        <span class="eyebrow"><span class="kn">ಕರ್ನಾಟಕ</span> &middot; one state, many worlds</span>
+        <h1 data-i18n-html="Explore <span>Karnataka</span>">Explore <span>Karnataka</span></h1>
+        <p class="lead">Your Gateway to Incredible Experiences</p>
+        <div class="hero-actions">
+          <a href="budget.html" class="btn pulse">Plan your budget</a>
+          <a href="#map" class="btn ghost">See the map</a>
+          <a href="places.html" class="btn ghost">All 30 places</a>
+        </div>
+      </div>
+      <div class="ring-ui" aria-live="polite">
+        <button class="ring-btn" id="ringPrev" aria-label="Previous destination">‹</button>
+        <div class="ring-caption"><strong id="ringName">Hampi</strong><span id="ringTag">Drag the carousel or use the arrows</span></div>
+        <button class="ring-btn" id="ringNext" aria-label="Next destination">›</button>
+      </div>
+    </section>
+
+    <section id="map" class="section mapsec" aria-label="Map of Karnataka">
+      <div class="section-inner">
+        <h2 class="reveal">Find your place on the map</h2>
+        <p class="sub reveal">The real outline and district borders of Karnataka, with thirty places. Drag to turn the map, then point at a glowing dot to see the place, its daily budget and the route from Bengaluru.</p>
+        <div class="map-stage" id="mapStage">
+          <canvas id="mapCanvas" aria-hidden="true"></canvas>
+          <svg id="mapSvg" role="group" aria-label="Schematic map of Karnataka with place markers"></svg>
+          <div class="map-tip" id="mapTip" hidden><a href="places.html">Place</a><small></small></div>
+        </div>
+        <p class="src map-attr">Outline and district borders: GADM data via <a href="https://github.com/geohacker/india" target="_blank" rel="noopener noreferrer">geohacker/india</a> (MIT licence), simplified. Approximate, not for legal or survey use. Prefer a list? Choose a place below.</p>
+        <div class="chips" id="mapList"></div>
+      </div>
+    </section>
+    <!-- Scroll journey: three.js flies the camera between destinations as you scroll -->
+    <section class="journey" id="journey" aria-label="Destination journey">
+      <div class="journey-sticky">
+        <article class="station left"><span class="num">01 · ಹಂಪಿ</span><h2>Hampi</h2><p>Stone chariots and temple towers rise out of a sea of ancient boulders — the lost capital of the Vijayanagara Empire at sunrise.</p><a class="btn" href="place.html?id=hampi">Explore Hampi</a></article>
+        <article class="station right"><span class="num">02 · ಮೈಸೂರು</span><h2>Mysore Palace</h2><p>Domes, arches and a hundred thousand bulbs: the Indo-Saracenic palace glows at dusk, and blazes during Dussehra.</p><a class="btn" href="place.html?id=mysuru">Explore Mysore</a></article>
+        <article class="station left"><span class="num">03 · ಜೋಗ</span><h2>Jog Falls</h2><p>Raja, Rani, Roarer and Rocket plunge into the gorge — thunderous in the monsoon, wrapped in Western Ghats mist.</p><a class="btn" href="place.html?id=jog-falls">Explore Jog Falls</a></article>
+        <article class="station right"><span class="num">04 · ಗೋಕರ್ಣ</span><h2>Gokarna</h2><p>Palms, quiet coves and Om Beach — end the journey watching the sun melt into the Arabian Sea.</p><a class="btn" href="place.html?id=gokarna">Explore Gokarna</a></article>
+      </div>
+    </section>
+    <nav class="rail" aria-label="Journey progress">
+      <div class="rail-line"><div class="rail-fill"></div></div>
+      <button type="button" aria-label="Hampi"><span>Hampi</span></button>
+      <button type="button" aria-label="Mysore Palace"><span>Mysore</span></button>
+      <button type="button" aria-label="Jog Falls"><span>Jog Falls</span></button>
+      <button type="button" aria-label="Gokarna"><span>Gokarna</span></button>
+    </nav>
+
+    <!-- Featured places -->
+    <section class="statement" aria-label="Karnataka in four lines">
+      <div class="statement-sticky"><p class="statement-text"><span class="beat">Stone temples.</span> <span class="beat">Silk cities.</span> <span class="beat">Forest trails.</span> <span class="beat">One state.</span></p></div>
+    </section>
+    <section id="destinations" class="section panel">
+      <div class="section-inner">
+        <h2 class="reveal">Top Destinations</h2>
+        <p class="sub reveal">Ancient temples, royal palaces, misty hills and wild forests — pick your next escape.</p>
+        <div class="card-container">
+        <div class="reveal d1">
+          <article class="card">
+            <span class="tag">Popular</span>
+            <img src="images/hampi.jpg" alt="Hampi Temple" loading="lazy">
+            <h3>Hampi</h3>
+            <p>A UNESCO World Heritage Site with stunning ancient temples and ruins.</p>
+            <a href="place.html?id=hampi">Details and budget →</a>
+          </article>
+        </div>
+        <div class="reveal d2">
+          <article class="card">
+            <span class="tag">Popular</span>
+            <img src="images/mysore-palace.webp" alt="Mysore Palace" loading="lazy">
+            <h3>Mysore Palace</h3>
+            <p>The royal heritage palace of Mysore, known for its grandeur and festivals.</p>
+            <a href="place.html?id=mysuru">Details and budget →</a>
+          </article>
+        </div>
+        <div class="reveal d3">
+          <article class="card">
+            <span class="tag">Popular</span>
+            <img src="images/jog-falls.jpg" alt="Jog Falls" loading="lazy">
+            <h3>Jog Falls</h3>
+            <p>One of the highest waterfalls in India, located in Shivamogga district.</p>
+            <a href="place.html?id=jog-falls">Details and budget →</a>
+          </article>
+        </div>
+        <div class="reveal d1">
+          <article class="card">
+            
+            <img src="images/coorg.webp" alt="Coorg Coffee Plantations" loading="lazy">
+            <h3>Coorg</h3>
+            <p>Known as the Scotland of India, Coorg is famous for coffee plantations and waterfalls.</p>
+            <a href="place.html?id=coorg">Details and budget →</a>
+          </article>
+        </div>
+        <div class="reveal d2">
+          <article class="card">
+            
+            <img src="images/gokarna.jpg" alt="Om Beach Gokarna" loading="lazy">
+            <h3>Gokarna</h3>
+            <p>A peaceful beach town with scenic views and famous Om Beach.</p>
+            <a href="place.html?id=gokarna">Details and budget →</a>
+          </article>
+        </div>
+        <div class="reveal d3">
+          <article class="card">
+            
+            <img src="images/bandipur.webp" alt="Tiger resting at Bandipur National Park" loading="lazy">
+            <h3>Bandipur National Park</h3>
+            <p>A wildlife sanctuary home to elephants, tigers, and lush greenery.</p>
+            <a href="place.html?id=bandipur">Details and budget →</a>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pick a theme -->
+    <section class="band reveal" style="--bg:url('/images/hampi.jpg');--pos:center 40%" aria-label="Stone that remembers">
+      <div class="band-in"><p class="band-line">Stone that remembers</p><p class="band-sub">Hampi, Badami and Aihole: a thousand years of carved rock.</p></div>
+    </section>
+
+    <section class="section themes">
+      <div class="section-inner">
+        <h2 class="reveal">Pick your theme</h2>
+        <p class="sub reveal">Start with what you like: forts, peaks, waterfalls or forest trails.</p>
+        <div class="theme-grid">
+          <a class="theme t1 reveal d1" href="treks.html?type=fort"><h3>Forts</h3><p>Climb to old hill-forts</p></a>
+          <a class="theme t2 reveal d2" href="treks.html?type=peak"><h3>Peaks</h3><p>Reach the high ridges</p></a>
+          <a class="theme t3 reveal d3" href="treks.html?type=waterfall"><h3>Waterfalls</h3><p>Walk to the falls</p></a>
+          <a class="theme t4 reveal d1" href="treks.html?type=forest"><h3>Forest</h3><p>Quiet shaded paths</p></a>
+          <a class="theme t5 reveal d2" href="treks.html?type=trail"><h3>Nature trails</h3><p>Easy walks close to home</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Know before you go -->
+    <section class="band reveal" style="--bg:url('/images/jog-falls.jpg');--pos:center" aria-label="Water, mist and green">
+      <div class="band-in"><p class="band-line">Water, mist and green</p><p class="band-sub">Jog Falls, Chikmagalur and the Western Ghats in the rains.</p></div>
+    </section>
+
+    <section class="section know">
+      <div class="section-inner">
+        <h2 class="reveal">Know before you go</h2>
+        <div class="know-grid">
+          <div class="know-tile reveal d1"><h3>Best time</h3><p>October to March is cooler and clearer. Monsoon trails are lush but slippery.</p></div>
+          <div class="know-tile reveal d2"><h3>Forest permits</h3><p>Many treks need a booking on the official Aranya Vihaara portal.</p></div>
+          <div class="know-tile reveal d3"><h3>Getting there</h3><p>Bengaluru is the main gateway by air, rail and road.</p></div>
+          <div class="know-tile reveal d1"><h3>Stay safe</h3><p>Carry water, start early and tell someone your route.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section">
+      <div class="section-inner">
+        <h2 class="reveal">Explore Karnataka</h2>
+        <p class="sub reveal">A few more glimpses of the state.</p>
+        <div class="gallery-container">
+        <figure class="reveal d1"><img src="images/nandi-hills.jpg" alt="Sunrise at Nandi Hills" loading="lazy"><figcaption>Sunrise at Nandi Hills</figcaption></figure>
+        <figure class="reveal d2"><img src="images/chikmagalur.jpg" alt="Chikmagalur waterfall" loading="lazy"><figcaption>Chikmagalur waterfall</figcaption></figure>
+        <figure class="reveal d3"><img src="images/bengaluru.jpg" alt="Bengaluru at dusk" loading="lazy"><figcaption>Bengaluru at dusk</figcaption></figure>
+        <figure class="reveal d1"><img src="images/udupi-ritual.jpg" alt="Fire ritual, coastal Karnataka" loading="lazy"><figcaption>Fire ritual, coastal Karnataka</figcaption></figure>
+        <figure class="reveal d2"><img src="images/badami.jpg" alt="Badami cliffs and temples" loading="lazy"><figcaption>Badami cliffs and temples</figcaption></figure>
+        <figure class="reveal d3"><img src="images/kayaking.jpg" alt="Kayaking in Karnataka" loading="lazy"><figcaption>Kayaking in Karnataka</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Budget call to action -->
+    <section class="band reveal" style="--bg:url('/images/wildlife.jpg');--pos:center" aria-label="Wild at dusk">
+      <div class="band-in"><p class="band-line">Wild at dusk</p><p class="band-sub">Bandipur, Nagarhole and Kabini: tigers, elephants and rivers.</p></div>
+    </section>
+
+    <section id="contact" class="section panel">
+      <div class="section-inner reveal">
+        <h2>Plan a trip that fits your budget</h2>
+        <p class="sub">Pick places, days and a travel style. We add up stay, food, local transport, entry fees and getting there.</p>
+        <p><a class="btn" href="budget.html">Open the budget planner</a> <a class="btn ghost" href="places.html">Browse all places</a></p>
+      </div>
+    </section>
+  </main>
+  <div class="photostrip" aria-hidden="true"><div class="ps-track"><img src="images/hampi.jpg" alt="" loading="lazy"><img src="images/jog-falls.jpg" alt="" loading="lazy"><img src="images/gokarna.jpg" alt="" loading="lazy"><img src="images/badami.jpg" alt="" loading="lazy"><img src="images/chikmagalur.jpg" alt="" loading="lazy"><img src="images/nandi-hills.jpg" alt="" loading="lazy"><img src="images/udupi-ritual.jpg" alt="" loading="lazy"><img src="images/wildlife.jpg" alt="" loading="lazy"><img src="images/kayaking.jpg" alt="" loading="lazy"><img src="images/temple-gopuram.jpg" alt="" loading="lazy"><img src="images/bengaluru.jpg" alt="" loading="lazy"><img src="images/hampi.jpg" alt="" loading="lazy"><img src="images/jog-falls.jpg" alt="" loading="lazy"><img src="images/gokarna.jpg" alt="" loading="lazy"><img src="images/badami.jpg" alt="" loading="lazy"><img src="images/chikmagalur.jpg" alt="" loading="lazy"><img src="images/nandi-hills.jpg" alt="" loading="lazy"><img src="images/udupi-ritual.jpg" alt="" loading="lazy"><img src="images/wildlife.jpg" alt="" loading="lazy"><img src="images/kayaking.jpg" alt="" loading="lazy"><img src="images/temple-gopuram.jpg" alt="" loading="lazy"><img src="images/bengaluru.jpg" alt="" loading="lazy"></div></div>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Karnataka Tourism | All Rights Reserved</p>
+  </footer>
+
+  <script src="js/i18n-data.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/cinema.js" defer></script>
+  <script src="js/gsap-fx.js" defer></script>
+  <script src="js/horizon.js" defer></script>
+  <script src="js/hero-textures.js" defer></script>
+  <script src="js/places-data.js" defer></script>
+  <script src="js/karnataka-geo.js" defer></script>
+  <script src="js/map3d.js" defer></script>
+  <script src="js/scene3d.js" defer></script>
+  <script src="js/boot3d.js" defer></script>
+</body>
+</html>

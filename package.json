@@ -1,0 +1,15 @@
+{
+  "name": "karnataka-tourism",
+  "version": "2.0.0",
+  "description": "Karnataka travel guide: 30 top places with photos, how to reach and detailed budgets, plus a trip budget planner. Static front end with a three.js hero.",
+  "scripts": {
+    "start": "node serve.js",
+    "build": "node scripts/copy-vendor.js",
+    "postinstall": "node scripts/copy-vendor.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "three": "0.160.0",
+    "gsap": "3.12.5"
+  }
+}
