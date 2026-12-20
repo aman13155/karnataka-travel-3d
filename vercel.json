@@ -1,8 +1,7 @@
-
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
-  "buildCommand": "node scripts/copy-vendor.js",
-  "outputDirectory": ".",
-  "framework": null
+  "builds": [
+    { "src": "main.py", "use": "@vercel/python", "config": { "includeFiles": "{public,backend}/**" } }
+  ],
+  "routes": [ { "src": "/(.*)", "dest": "main.py" } ]
 }
